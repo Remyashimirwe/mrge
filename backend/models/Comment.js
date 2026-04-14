@@ -1,11 +1,8 @@
 const mongoose = require('mongoose');
 
 const commentSchema = new mongoose.Schema({
-  text: String,
-  createdAt: {
-      type: Date,
-      default: Date.now
-  }
+    username: String,
+    comment: String
 });
 
 const Comment = mongoose.model('Comment', commentSchema);

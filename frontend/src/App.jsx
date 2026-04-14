@@ -59,10 +59,10 @@ function App() {
 
               <h2 className={"text-2xl font-semibold m-4"}>All Comments</h2>
               {comments.map((c) => (
-                  <div key={c._id}>
-                      <strong>{c.username}:</strong> {c.comment}
-                      <button onClick={() => updateComment(c._id)}>Edit</button>
-                      <button onClick={() => deleteComment(c._id)}>Delete</button>
+                  <div key={c._id} className={"mb-4 p-4 border border-gray-300 rounded flex gap-1"}>
+                      <strong className={'font-semibold'}>{c.username}:</strong> {c.comment}
+                      <button onClick={() => updateComment(c._id)} className={'bg-yellow-500 hover:bg-yellow-700 text-white font-bold py-2 px-4 rounded'}>Edit</button>
+                      <button onClick={() => deleteComment(c._id)} className={'bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded'}>Delete</button>
                   </div>
               ))}
           </div>
